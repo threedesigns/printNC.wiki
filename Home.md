@@ -35,3 +35,7 @@ Please share your modification ideas with us on [Discord](https://discord.gg/Rxz
 ## License
 
 The PrintNC is completely open-source and operates under the CC BY 4.0 license. See the [LICENSE](LICENSE.md) file for more information.
+
+## Other
+
+[Wiki History](https://github.com/threedesigns/printNC/wiki/_history)
