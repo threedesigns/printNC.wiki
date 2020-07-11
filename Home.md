@@ -12,7 +12,7 @@ Additional information can also be found on the official website: [https://three
 ## Where to Start
 
 1. Read the [FAQ](doc/faq.md).
-1. If you plan on building the default PrintNC without additional customizations, get the correct 3D printing files: [Download](src/) or get the fusion360 file [here](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L). These parts are available for purchase from the [ThreeDesign store](https://threedesign.store/store/?model_number=3dparts) as well.
+1. If you plan on building the default PrintNC without additional customizations, get the correct 3D printing files: [download](src/) or get the [Fusion 360 file](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L). These parts are available for purchase from the [ThreeDesign store](https://threedesign.store/store/?model_number=3dparts) as well.
 1. Collect remaining materials: [see BOM](doc/bom.md)
 1. Assemble
 
