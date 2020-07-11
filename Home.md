@@ -24,7 +24,7 @@ Additional information can also be found on the official website: [https://three
 - Get the right Z-Axis motor mount to print (depending on the [z-Axis FacePlate](src/FacePlatesDXF) and Motor Version: [Download](src/)). 
 <br />For more information about cutting your own faceplate, files can be downloaded [here](https://threedesign.store/downloads/). To order a machined plate see the [official store](https://threedesign.store/store/?model_number=faceplate).
 
-Please share your modification ideas with us on [Discord](https://discord.gg/RxzPna6) in the mods-and-axes-development channel!
+Please share your modification ideas with us on [Discord](https://discord.gg/RxzPna6) in the #mods-and-axes-development channel!
 
 
 ## License
