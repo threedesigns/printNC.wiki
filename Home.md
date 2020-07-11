@@ -7,14 +7,14 @@ The PrintNC project is in active development and community participation is high
 
 Is there something you’re looking for that is not here yet? You can live chat on the [PrintNC Discord](https://discord.gg/RxzPna6) or head to [r/printnc](http://www.reddit.com/r/printnc) and ask there. Answers are fast and the community is quickly growing!
 
-Additional information can also be found on the official website: [https://threedesign.store](https://threedesign.store)
+Additional information can also be found on the official website: [https://threedesign.store](https://threedesign.store).
 
 ## Where to Start
 
 1. Read the [FAQ](doc/faq.md).
 1. If you plan on building the default PrintNC without additional customizations, get the correct 3D printing files: [download](src/) or get the [Fusion 360 file](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L). These parts are available for purchase from the [ThreeDesign store](https://threedesign.store/store/?model_number=3dparts) as well.
-1. Collect remaining materials: [see BOM](doc/bom.md)
-1. Assemble
+1. Collect remaining materials: [see the BOM](doc/bom.md).
+1. Assemble!
 
 ## Modifications/Enhancements
 
@@ -25,7 +25,6 @@ Additional information can also be found on the official website: [https://three
 <br />For more information about cutting your own faceplate, files can be downloaded [here](https://threedesign.store/downloads/). To order a machined plate see the [official store](https://threedesign.store/store/?model_number=faceplate).
 
 Please share your modification ideas with us on [Discord](https://discord.gg/RxzPna6) in the #mods-and-axes-development channel!
-
 
 ## License
 
