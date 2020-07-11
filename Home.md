@@ -5,7 +5,7 @@ The PrintNC is a high performance, DIY CNC router. It's based on a steel frame t
 
 The PrintNC project is in active development and community participation is highly encouraged!
 
-Is there something you’re looking for that is not here yet? You can live chat on the PrintNC [Discord](https://discord.gg/RxzPna6) or head to [r/printnc](http://www.reddit.com/r/printnc) and ask there. Answers are fast and the community is quickly growing!
+Is there something you’re looking for that is not here yet? You can live chat on the [PrintNC Discord](https://discord.gg/RxzPna6) or head to [r/printnc](http://www.reddit.com/r/printnc) and ask there. Answers are fast and the community is quickly growing!
 
 Additional information can also be found on the official website: [https://threedesign.store](https://threedesign.store)
 
