@@ -20,12 +20,9 @@ Additional information can also be found on the official website: [https://three
 
 - The PrintNC can be built with Nema 17 or Nema 23 stepper motors: [see the FAQ](doc/faq.md).
 - It is possible to define the footprint/beam size of your PrintNC: Calculator ([metric](https://threedesign.store/metric-frame-size-calculator/) / [imperial](https://threedesign.store/imperial-frame-size-calculator/)).
-- Depending on the size and corner radius of your steel beams, multiple 3D printing files are available: [Download](src/) or get the fusion360 file [here](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L).
+- Depending on the size and corner radius of your steel beams, multiple 3D printing files are available: [Download](src/) or get the [Fusion 360 file](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L).
 - Get the right Z-Axis motor mount to print (depending on the [z-Axis FacePlate](src/FacePlatesDXF) and Motor Version: [Download](src/)). 
 <br />For more information about cutting your own faceplate, files can be downloaded [here](https://threedesign.store/downloads/). To order a machined plate see the [official store](https://threedesign.store/store/?model_number=faceplate).
-
-If you would like to modify some parts, you could use the fusion360 File:
-[Download](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L) 
 
 Please share your modification ideas with us on [Discord](https://discord.gg/RxzPna6) in the mods-and-axes-development channel!
 
