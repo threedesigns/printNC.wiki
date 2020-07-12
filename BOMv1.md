@@ -53,14 +53,4 @@
 | DRV8825                        |   4   |                                                                                     |            |     x      |
 |                                |       |                                                                                     |            |            |
 |                                |       |                                                                                     |            |            |
-| **TOOLS**                      |       |                                                                                     |            |            |
-| Cordless Drill                 |       |                                                                                     |            |            |
-| Hammer                         |       |                                                                                     |            |            |
-| 6.5mm Drill Bit                |       |                                                                                     |            |            |
-| 5mm Drill Bit                  |       |                                                                                     |            |            |
-| 4.2mm Drill Bit                |       |                                                                                     |            |            | M5 Tap
-| 4mm Allen Key                  |       |                                                                                     |            |            |
-| 5mm Allen Key                  |       |                                                                                     |            |            |
-| M5 Combo Tap/Drill             |       |                                                                                     |            |            |
-| M6 Combo Tap/Drill             |       |                                                                                     |            |            |
-|                                |       |                                                                                     |            |            |
+

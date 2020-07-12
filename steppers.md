@@ -3,6 +3,20 @@
 The original design of printNC started out using Nema 17 motors.  
 Although adequate, it was quickly realised that Nema 23 motors were better suited to this application.
 
+## Open Loop or Closed Loop?
+
+What is the difference?  
+- Open loop stepper motors are instructed to move by the software/stepper motor driver and it is assumed that they have moved as instructed as there is no feedback. All the information is one way from the driver to the stepper motor. If a movement is too fast or there is too much force preventing the motor from moving, the controller will not know and the part being machined will not come out as expected.  
+- Closed loop stepper motors feedback their state to the controller. Therefore, if the motor skips in anyway, the controller knows to send more steps to make up for the loss. It usually does so by having some form of encoder attached to the stepper that counts the rotations.
+
+There are other advantages of closed loop stepper motors over open loop, such as:
+- Improved torque characteristics.
+- Improved power/torque output curve.
+- Higher running speeds.
+- Better control of acceleration and deceleration.
+
+Typical cost for a stepper motor + driver for an open loop system is somewhere in the region of $40-50 USD. Typical costs for a closed loop stepper motor + driver is somewhere in the region of $100+.
+
 ## Choosing a stepper motor
 
 ### Number of wires (unipolar/bipolar)
