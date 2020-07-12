@@ -7,6 +7,7 @@
 - [Print Settings](https://github.com/threedesigns/printNC/wiki/print_settings)
 - [Wasteboard Information](https://github.com/threedesigns/printNC/wiki/wasteboard)
 - [printNC Versions](https://github.com/threedesigns/printNC/wiki/version-history)
+- [Electronics](https://github.com/threedesigns/printNC/wiki/Electronics-Overview)
 
 ## Version Specific Information
 
