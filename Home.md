@@ -11,14 +11,15 @@ Additional information can also be found on the official website: [https://three
 
 ## Where to Start
 
-1. Read the [FAQ](doc/faq.md).
+1. Read the [FAQ](https://github.com/threedesigns/printNC/wiki/FAQ).
+1. Determine the workarea that is required. The standard build printNC has a cutting area of 1000 mm x 600 mm.
 1. If you plan on building the default PrintNC without additional customizations, get the correct 3D printing files: [download](src/) or get the [Fusion 360 file](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L). These parts are available for purchase from the [ThreeDesign store](https://threedesign.store/store/?model_number=3dparts) as well.
-1. Collect remaining materials: [see the BOM](doc/bom.md).
+1. Collect remaining materials: [see the BOM](https://github.com/threedesigns/printNC/wiki/BOMv1).
 1. Assemble!
 
 ## Modifications/Enhancements
 
-- The PrintNC can be built with Nema 17 or Nema 23 stepper motors: [see the FAQ](doc/faq.md).
+- The PrintNC can be built with Nema 17 or Nema 23 stepper motors: [see the FAQ](https://github.com/threedesigns/printNC/wiki/FAQ).
 - It is possible to define the footprint/beam size of your PrintNC: Calculator ([metric](https://threedesign.store/metric-frame-size-calculator/) / [imperial](https://threedesign.store/imperial-frame-size-calculator/)).
 - Depending on the size and corner radius of your steel beams, multiple 3D printing files are available: [Download](src/) or get the [Fusion 360 file](https://drive.google.com/open?id=1qccpafKKw5RdyNG6PrTtAz_MatO8Yz8L).
 - Get the right Z-Axis motor mount to print (depending on the [z-Axis FacePlate](src/FacePlatesDXF) and Motor Version: [Download](src/)). 
