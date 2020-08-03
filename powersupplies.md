@@ -13,4 +13,21 @@ If the go to manufacturer for power supplies is MeanWell. They are known to supp
 Another route to go down is to find a server power supply.
 The current recommended power supply is a Cisco WS-CAC-6000W or similar output in the series. These are able to supply up to 127A @42v (as well as 3.3v, 5v and 12v) and can usually be bought refurbished very cheaply. The voltage can be lowered or increased. Further information can be found [here](https://forum.mosfetkiller.de/viewtopic.php?f=2&t=63559).
 
-A method for connecting the CISCO WS-CAC-1300W Catalyst 6500 power supply is here:  
+A method for connecting the CISCO WS-CAC-1300W Catalyst 6500 power supply is as follows:  
+
+Materials needed: 
+ring-style crimp stakon connectors 
+1m/3ft each of Red and Black #10 or #12 stranded single conductor wire
+1 - 6 pin PCIe power cable splitter
+1 or 2 - 6 pin PCIe power cable extension
+
+Turn the power supply upside down and remove the front cover (16 small screws, leave the 4 in for the fan) and disconnect the 3 cables (fan, LEDs and line voltage)
+
+Disconnect the two small cables running from the top to bottom circuit board. Then flip it over, removed the 6 screws on top, and two on the sides and stand up the top for access to the rear board with the power connections.
+
+Remove the 4 screws to free the power connector board, and connect the PCIe 6 pin power splitter cable and #10 or 12 stranded with ring stakon crimped connectors to the 42V and 42GND screws.
+
+Run the 6pin connector and two #10/12 wires though the hole in the back plate and reassemble.
+
+Ensure all the connectors are attached before putting all the screws in. The 6 pin splitter for the back board, the two cables between the top and bottom circuit boards, and the three cables between the front plate and the top circuit board.
+
