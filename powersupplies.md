@@ -13,6 +13,8 @@ If the go to manufacturer for power supplies is MeanWell. They are known to supp
 Another route to go down is to find a server power supply.
 The current recommended power supply is a Cisco WS-CAC-6000W or similar output in the series. These are able to supply up to 127A @42v (as well as 3.3v, 5v and 12v) and can usually be bought refurbished very cheaply. The voltage can be lowered or increased. Further information can be found [here](https://forum.mosfetkiller.de/viewtopic.php?f=2&t=63559).
 
+## Cisco Connection Method
+
 A method for connecting the CISCO WS-CAC-1300W Catalyst 6500 power supply is as follows:  
 
 Materials needed: 
