@@ -1,13 +1,13 @@
 ## ON/OFF Circuit.
 
-The On/Off switch, it sounds very simple, it is just a switch. But is it really? From a safety perspective, a mechanical switch is usually not the best alternative on any machine that can move by itself.
+The On/Off switch. It sounds very simple, it is just a switch. But is it really? From a safety perspective, a mechanical switch is usually not the best alternative on any machine that can move by itself.
 
 
 ## Emergency Stop
 
-A Emergency Stop is a safety mechanism used to shut off machinery in an emergency. Unlike a normal shut-down switch or shut-down procedure, which shuts down all systems in order and turns off the machine without damage, a emergency switch is designed and configured to abort the operation as quickly as possible, and to be operated simply and quickly (so that even a panicked operator or a by-stander can activate it).
+An Emergency Stop is a safety mechanism used to shut off machinery in an emergency. Unlike a normal shut-down switch or shut-down procedure, which shuts down all systems in order and turns off the machine without damage, an Emergency Stop is designed and configured to abort the operation as quickly as possible, and to be operated simply and quickly (so that even a panicked operator or a by-stander can activate it).
 
-A emergency stop should **never be dependent on your control software working properly**. It is a good idea to also trigger a e-stop in your controller simultaneously, but this can not be the only method to achieve safety. You can have a large array of faults, and physically disconnecting power also removes danger from most electrical faults as well.
+An Emergency Stop should **never be dependent on your control software working properly**. It is a good idea to also trigger a e-stop in your controller simultaneously, but this can not be the only method to achieve safety. You can have a large array of faults, and physically disconnecting power also removes danger from most electrical faults as well.
 
 **The requirements for the emergency stop function as stipulated in IEC 60204-1 ("Safety of machinery") are as follows:**
 * The emergency stop function must have priority over and deactivate all other functions and operation in any mode.
