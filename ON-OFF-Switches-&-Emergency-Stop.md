@@ -7,6 +7,8 @@ The On/Off switch, it sounds very simple, it is just a switch. But is it really?
 
 A Emergency Stop is a safety mechanism used to shut off machinery in an emergency, when it cannot be shut down in the usual manner. Unlike a normal shut-down switch or shut-down procedure, which shuts down all systems in order and turns off the machine without damage, a emergency switch is designed and configured to abort the operation as quickly as possible, and to be operated simply and quickly (so that even a panicked operator or a by-stander can activate it).
 
+A emergency should never be dependent on your control software working properly. It is a good idea to also trigger a e-stop in your controller simultaneously, but this can not be the only method to achieve safety. You can have a large array of faults, and physically disconnecting power also removes danger from most electrical faults as well.
+
 **The requirements for the emergency stop function as stipulated in IEC 60204-1 ("Safety of machinery") are as follows:**
 * The emergency stop function must have priority over and deactivate all other functions and operation in any mode.
 * The power supply for all machines that are capable of inducing a dangerous condition must be removed as quickly as possible without causing any other dangers.
