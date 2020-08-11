@@ -17,4 +17,4 @@ A Emergency Stop is a safety mechanism used to shut off machinery in an emergenc
 * Emergency stop equipment must be placed where operators can see and access them easily and can operate them without exposure to hazards.
 
 ### Rule of thumb about E-Stop button placement
-These rules about placement can be cooked down to a rule of thumb called "Within arms reach". Imagine yourself getting stuck point around the machine. Can you reach the emergency stop? If not, you might want to look into a secondary emergency stop button. At the same time, you want to avoid to place E-Stop buttons where they might interfere with the regular operation of the machine, so in the case of the PNC, the width of the working area and the 
+These rules about placement can be cooked down to a rule of thumb called **"Within arms reach"**. Imagine yourself getting stuck point around the machine. Can you reach the emergency stop? If not, you might want to look into a secondary emergency stop button. At the same time, you want to avoid to place E-Stop buttons where they might interfere with the regular operation of the machine, so in the case of the PNC, the width of the working area and the 
