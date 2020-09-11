@@ -1,4 +1,4 @@
-Required wiring for spindles: 
+## Required wiring for spindles:
 
 Double-shielded (braided and foil) 4 conductor VFD wire. 
 
@@ -11,12 +11,12 @@ A 2.2kW spindle is a 3HP motor, and a 1.5kW spindle is a 2HP motor.
 
 Reference for calculations: https://www.lapptannehill.com/resources/technical-information/vfd-cable-selection-guide  
 
-Recommended wiring for steppers:
+## Recommended wiring for steppers:
 
 Foil shielded 4 conductor wire. 
 Up to 5A steppers can use #22 AWG or 0.75mm^2 cable.
 
-Recommended wiring for endstop switches or sensors:
+## Recommended wiring for endstop switches or sensors:
 
 Cat5/6 ethernet cable (stranded or patch, not solid core or riser) or 2-3 conductor shielded #24AWG (or larger) 
 
