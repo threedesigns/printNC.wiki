@@ -13,6 +13,8 @@ Metric and British horsepower are slightly different, so I'm going to use the me
 A 2.2kW spindle is a 3HP motor, and a 1.5kW spindle is a 2HP motor.  
 
 Reference for calculations: https://www.lapptannehill.com/resources/technical-information/vfd-cable-selection-guide  
+Reference for shield requirement:
+https://www.wireandcabletips.com/how-much-importance-does-shielding-have-on-my-vfd-cable-selection/
 
 ## Recommended wiring for steppers:
 
