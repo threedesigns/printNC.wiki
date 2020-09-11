@@ -8,3 +8,4 @@ This will give an overview of the various electrical components that will be req
 - [Power Supplies](https://github.com/threedesigns/printNC/wiki/powersupplies)
 - [Endstops](https://github.com/threedesigns/printNC/wiki/endstops)
 - [On/Off Switches and Emergency Stops](https://github.com/threedesigns/printNC/wiki/ON-OFF-Switches-&-Emergency-Stop)
+- [Wire Sizing](https://github.com/threedesigns/printNC/wiki/Wire-Sizing)
