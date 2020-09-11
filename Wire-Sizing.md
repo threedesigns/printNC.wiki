@@ -2,8 +2,11 @@
 
 Double-shielded (braided and foil) 4 conductor VFD wire. 
 
-2.2kW 120V pindle use #16 AWG or 1.5mm^2 VFD cable.
-2.2kW 220V spindle use #18 AWG or 1.0mm^2 VFD cable.
+* 2.2kW 120V spindle use #16 AWG or 1.5mm^2 VFD cable.
+* 2.2kW 220V spindle use #18 AWG or 1.0mm^2 VFD cable.
+* 1.5kW 120V spindle use #16 AWG or 1.0mm^2 VFD cable.
+* 1.5kW 220V spindle use #18 AWG or 0.75mm^2 VFD cable.
+ 
 
 HP is typically used as the method of determining motor strength and required cabling. 
 Metric and British horsepower are slightly different, so I'm going to use the median of 740W = 1HP. 
