@@ -10,4 +10,4 @@ This will give an overview of the various electrical components that will be req
 - [On/Off Switches and Emergency Stops](https://github.com/threedesigns/printNC/wiki/ON-OFF-Switches-&-Emergency-Stop)
 - [Wire Sizing](https://github.com/threedesigns/printNC/wiki/Wire-Sizing)
 
-There is an excellent [LinuxCNC wiki article](http://linuxcnc.org/docs/html/integrator/wiring.html) that covers additional detail about wiring choices and best-practices.
+There is also an excellent [LinuxCNC wiki article](http://linuxcnc.org/docs/html/integrator/wiring.html) that covers additional detail about wiring choices and best-practices.
