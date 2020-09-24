@@ -14,7 +14,7 @@ Some additional information can also be found on the official website: [https://
 3. Check out the [Notion gallery](https://www.notion.so/Gallery-ec2d65f67879401fac79c2fd285c456a) for images of current builds and useful information drawn from community discussion.
 3. Determine the work area that is required. The standard-build printNC has a cutting area of 1000 mm x 600 mm, but you can customize your build to your needs using the PrintNC Calculator: ([Metric](https://threedesign.store/metric-frame-size-calculator/) / [Imperial](https://threedesign.store/imperial-frame-size-calculator/))
 4. Download and inspect the latest [Fusion 360 assembly file](https://a360.co/3cYI9mZ). You can use this to input your build parameters and generate the necessary files for the 3D-printed components (including NEMA 17 or 23 motor mounts).
-5. Collect the remaining materials. [See the BOM](https://docs.google.com/spreadsheets/d/1c6d8WWfv6WPYxFMVBvd9WljQqx8IYBTDOvztuTnODhs/edit#gid=629460963) for a list of necessary parts.
+5. Collect the remaining materials. [See the BOM](https://docs.google.com/spreadsheets/d/1c6d8WWfv6WPYxFMVBvd9WljQqx8IYBTDOvztuTnODhs/edit#gid=1239777862) for a list of necessary parts.
 6. Assemble! There's [an excellent introductory guide](https://docs.google.com/document/d/17gwFkWC_2VDLrw6YU4NhVAQ2QnFbIhheRZ2Tm1GL61k/edit#heading=h.z6ne0og04bp5) to get you started.
 
 ## License
