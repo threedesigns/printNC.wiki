@@ -18,10 +18,10 @@ The current recommended power supply is a Cisco WS-CAC-6000W or similar output i
 A method for connecting the CISCO WS-CAC-1300W Catalyst 6500 power supply is as follows:  
 
 Materials needed: 
-ring-style crimp stakon connectors 
-1m/3ft each of Red and Black #10 or #12 stranded single conductor wire
-1 - 6 pin PCIe power cable splitter
-1 or 2 - 6 pin PCIe power cable extension
+ - ring-style crimp stakon connectors 
+ - 1m/3ft each of Red and Black #10 or #12 stranded single conductor wire
+ - 1 - 6 pin PCIe power cable splitter
+ - 1 or 2 - 6 pin PCIe power cable extension
 
 Turn the power supply upside down and remove the front cover (16 small screws, leave the 4 in for the fan) and disconnect the 3 cables (fan, LEDs and line voltage)
 
