@@ -15,7 +15,7 @@ The current recommended power supply is a Cisco WS-CAC-6000W or similar output i
 
 ## Cisco Connection Method
 
-A method for connecting the CISCO WS-CAC-1300W Catalyst 6500 power supply is as follows:  
+A method for connecting the Sony CISCO WS-CAC-1300W Catalyst 6500 power supply is as follows:  
 
 Materials needed: 
  - ring-style crimp stakon connectors 
