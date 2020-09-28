@@ -1,4 +1,3 @@
-# LinuxCNC: Raspberry Pi 4 and Mesa 7I76E
 LinuxCNC is control software that will allow you to control your CNC machine with either a parallel port or an ethernet connection. The purpose of this article is to help you completely configure your Raspberry Pi 4 to run LinuxCNC and to communicate with a Mesa 7I76E card via ethernet. Optional instructions are included to enable SSH/VNC to allow remote terminal and desktop access.
 
 ## Preliminary Work
