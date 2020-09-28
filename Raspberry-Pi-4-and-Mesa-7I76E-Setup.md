@@ -41,4 +41,13 @@ Finally, for these settings to take effect you will reboot your Pi using
 ```
 sudo reboot
 ```
-
+### Verifying Communication
+Once your Pi is online and has been configured with a static IP address on the eth0 interface, connect it to your Mesa board and ensure the Mesa board is connected to power. Open a terminal and test the connection to the Mesa board using `ping` as follows:
+```
+ping 10.10.10.10
+```
+If successful, you should get ping responses as shown below:
+```
+example ping response
+```
+To cancel the pinging operation and regain control of your terminal, press `CTRL+C`. If you did not get any successful ping responses, you *might* have a problem with your configuration. Before trying further troubleshooting, simply power down the Mesa board and the Raspberry Pi and then power them back on. After rebooting, try pinging the Mesa board again to see if it works. If not, consult the #LinuxCNC channel on the Discord server for further assistance.
