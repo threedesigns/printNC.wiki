@@ -25,7 +25,7 @@ With W1 set in the LEFT position, connect your power supply as shown below.
 ## Setting up the Raspberry Pi
 ### First Launch
 Using your drive flashed with the LinuxCNC-provided operating system:
-* While powered off, install the MicroSD card into your Raspberry Pi
+* While powered off, connect your MicroSD card or external USB drive to your Raspberry Pi
 * Connect the Raspberry Pi to a monitor and keyboard/mouse
 * Power up the Raspberry Pi
 
