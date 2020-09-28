@@ -14,7 +14,11 @@ To "install" an operating system on your Raspberry Pi, you must flash the OS ima
 * Flash!
 
 ## Setting up the Mesa 7I76E Board
-The configuration of the Mesa 7I76E board to communicate with your Raspberry Pi is very simple. Pin W3 on the board configures the IP address of the device. In our case, we want the W3 pin in the "up" position ("up" is a relative term -- it is assumed that your Ethernet port is pointing left). This will configure the device to use a static IP address of 10.10.10.10
+The configuration of the Mesa 7I76E board to communicate with your Raspberry Pi is very simple. Pin W2 and W3 on the board work together to configure the IP address of the device. In our case, we want to use the EEPROM setting of 10.10.10.10, which requires W2 to be set in the DOWN position and W3 to be in the UP position. NOTE: UP/DOWN/LEFT/RIGHT are relative positions, and it is assumed that the Ethernet port is pointing to your left.
+
+After configuring pin W2 and W3, you'll need to supply power to your Mesa board. There are two different schemes for powering your Mesa board and both methods are described in the [Mesa 7I76E manual](http://www.mesanet.com/pdf/parallel/7i76eman.pdf). For a PrintNC, it is sufficient to share Field I/O power with Logic Power (pin W1 in the LEFT position).
+
+With W1 set in the LEFT position, connect your power supply as shown below.
 
 ## Setting up the Raspberry Pi
 ### First Launch
