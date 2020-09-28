@@ -75,3 +75,12 @@ A Raspberry Pi can be used by connecting a monitor and keyboard/mouse as you've 
 To enable these options, go to Menu (top left - the Raspberry icon) -> Preferences -> Raspberry Pi Configuration. Click "Interfaces" and Enable "VNC" and/or "SSH". If you are unfamiliar with VNC and SSH there are numerous articles on the web that will walk you through utilizing these tools. One of each are included for your convenience:
 * [VNC: Remote access a Raspberry Pi](https://magpi.raspberrypi.org/articles/vnc-raspberry-pi)
 * [SSH: Remote control your Raspberry Pi](https://magpi.raspberrypi.org/articles/ssh-remote-control-raspberry-pi)
+
+If you choose to control your Pi via VNC without a monitor attached, there is one more thing you must do. If you reboot your Pi with no monitor plugged in, you will get a message on VNC that states "Cannot currently show the desktop." This is because the Pi does not know what resolution to display. To fix this, you need to do a few things in the terminal. If you have SSH enabled, you can still SSH into the Pi and you can change the settings from there. * Open a terminal and type `sudo raspi-config`
+* Navigate to `Advanced Options` and `Resolution`
+* Choose a resolution besides Default
+* Select Ok 
+* Select Finish
+* Select Yes
+
+That's it! You're all set up. Finally, you'll want to go to `Menu -> CNC -> Pncconf Wizard` to set up your machine.
