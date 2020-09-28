@@ -60,6 +60,6 @@ To cancel the pinging operation and regain control of your terminal, press `CTRL
 ### (Optional) Enabling VNC and SSH
 A Raspberry Pi can be used by connecting a monitor and keyboard/mouse as you've likely done up until this point; however, sometimes it is more convenient to connect to the Pi remotely from another computer such as a laptop or desktop on the same network. VNC is a tool that will allow you do control your Pi similar to Windows' Remote Desktop functionality. SSH will allow you to connect to the terminal of the Pi.
 
-To enable these options, go to Menu (top left - the Raspberry icon) -> Preferences -> Raspberry Pi Configuration. Click "Interfaces" and Enable "VNC" and "SSH". If you are unfamiliar with VNC and SSH there are numerous articles on the web that will walk you through utilizing these tools. One of each are included for your convenience:
+To enable these options, go to Menu (top left - the Raspberry icon) -> Preferences -> Raspberry Pi Configuration. Click "Interfaces" and Enable "VNC" and/or "SSH". If you are unfamiliar with VNC and SSH there are numerous articles on the web that will walk you through utilizing these tools. One of each are included for your convenience:
 * [VNC: Remote access a Raspberry Pi](https://magpi.raspberrypi.org/articles/vnc-raspberry-pi)
 * [SSH: Remote control your Raspberry Pi](https://magpi.raspberrypi.org/articles/ssh-remote-control-raspberry-pi)
