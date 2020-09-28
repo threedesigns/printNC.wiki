@@ -41,7 +41,7 @@ sudo nano /etc/dhcpcd.conf
 Navigate to the bottom of the file using your arrow key and enter the following:
 ```
 interface eth0
-static ip_address=10.10.10.1/24
+static ip_address=10.10.10.11/24
 ```
 Then, save the file using `CTRL+X`, `Y`, and then `Enter`.
 Finally, for these settings to take effect you will reboot your Pi using
