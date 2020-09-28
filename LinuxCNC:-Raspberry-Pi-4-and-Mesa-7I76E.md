@@ -29,7 +29,7 @@ Using your drive flashed with the LinuxCNC-provided operating system:
 * Connect the Raspberry Pi to a monitor and keyboard/mouse
 * Power up the Raspberry Pi
 
-There will be a series of dialog boxes that will take you through the initial setup of the device. Optionally, connect to your WiFi when prompted. **When asked to check for updates, choose carefully!** Your Raspberry Pi should not be used for general web browsing and hosting various applications. It is a best practice to dedicate this device to LinuxCNC only. By updating the device, you could potentially make a system change that breaks something within LinuxCNC. I recommend not updating.
+There will be a series of dialog boxes that will take you through the initial setup of the device. Optionally, connect to your WiFi when prompted. **When asked to check for updates, choose carefully!** It is a best practice to devote this device solely to running LinuxCNC. The out-of-the-box operating system is expected to work with LinuxCNC. If you perform system updates you could inadvertently make a system change that affects the performance or compatibility of LinuxCNC.
 
 ### Configuring your Ethernet port
 Next, you will set up a static IP address on your Raspberry Pi eth0 interface. Open a terminal and enter the following command:
