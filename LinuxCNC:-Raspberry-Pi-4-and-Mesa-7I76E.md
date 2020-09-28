@@ -55,7 +55,7 @@ If successful, you should get ping responses as shown below:
 ```
 example ping response
 ```
-To cancel the pinging operation and regain control of your terminal, press `CTRL+C`. If you did not get any successful ping responses, you *might* have a problem with your configuration. Before trying further troubleshooting, simply power down the Mesa board and the Raspberry Pi and then power them back on. After rebooting, try pinging the Mesa board again to see if it works. If not, consult the #LinuxCNC channel on the Discord server for further assistance.
+To cancel the pinging operation and regain control of your terminal, press `CTRL+C`. If you did not get any successful ping responses, you *might* have a problem with your configuration. Before trying further troubleshooting, simply power down (unplug) the Mesa board and the Raspberry Pi and then power them back on. After rebooting, try pinging the Mesa board again to see if it works. If not, consult the [#LinuxCNC](https://discord.gg/WD84VZv) channel on the Discord server for further assistance.
 
 ### (Optional) Enabling VNC and SSH
 A Raspberry Pi can be used by connecting a monitor and keyboard/mouse as you've likely done up until this point; however, sometimes it is more convenient to connect to the Pi remotely from another computer such as a laptop or desktop on the same network. VNC is a tool that will allow you do control your Pi similar to Windows' Remote Desktop functionality. SSH will allow you to connect to the terminal of the Pi.
