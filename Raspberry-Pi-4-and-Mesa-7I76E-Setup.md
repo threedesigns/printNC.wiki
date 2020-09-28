@@ -37,5 +37,8 @@ interface eth0
 static ip_address=10.10.10.1/24
 ```
 Then, save the file using `CTRL+X`, `Y`, and then `Enter`.
-Finally, for these settings to take effect you will reboot your Pi using `sudo reboot`
+Finally, for these settings to take effect you will reboot your Pi using
+```
+sudo reboot
+```
 
