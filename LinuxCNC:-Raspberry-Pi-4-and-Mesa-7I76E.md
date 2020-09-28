@@ -7,12 +7,12 @@ Optional instructions are included to enable VNC/SSH to allow remote terminal an
 First, you'll want to get the latest version of LinuxCNC for the Raspberry Pi. LinuxCNC itself is software that runs on Linux, but it is distributed as a full operating system image that is set up and ready to run. As of the time of this article, LinuxCNC 2.8.0 is the latest version. On the [LinuxCNC downloads page](http://linuxcnc.org/downloads/) there is an entry titled **LinuxCNC 2.8.0 Raspberry Pi OS based on Debian 10 Buster** that you need to download. The file size is about 1.2GB.
 
 ### Flashing your Raspberry Pi MicroSD Card
-To "install" an operating system on your Raspberry Pi, you must flash the OS image onto the "hard drive" that the Pi will use. For the purpose of this article, it is assumed that you will be using a standard MicroSD card. Alternative options exist such as connecting an external drive via USB. There are various software packages available to flash images to a drive and [balenaEtcher](https://www.balena.io/etcher/) is among the easiest.
+To "install" an operating system on your Raspberry Pi, you must flash the OS image onto the "hard drive" that the Pi will use. The hard drive can be a MicroSD card (as is standard for Pi), or it can be an external USB drive. There are various software packages available to flash images to a drive and [balenaEtcher](https://www.balena.io/etcher/) is among the easiest.
 * Download/install balenaEtcher
-* Using a MicroSD/SD card adapter, connect your MicroSD card to your computer
+* Connect the drive that you are using for the Pi to your computer
 * Launch balenaEtcher
 * Select the .zip file that you downloaded from the LinuxCNC website
-* Ensure that the MicroSD card is selected in the middle of the application (IMPORTANT!! don't accidentally flash the wrong drive)
+* Ensure that the correct drive is selected in the middle of the application (IMPORTANT!! don't accidentally flash the wrong drive)
 * Flash!
 
 ## Setting up the Mesa 7I76E Board
@@ -24,7 +24,7 @@ With W1 set in the LEFT position, connect your power supply as shown below.
 
 ## Setting up the Raspberry Pi
 ### First Launch
-Using your MicroSD card flashed with the LinuxCNC-provided operating system:
+Using your drive flashed with the LinuxCNC-provided operating system:
 * While powered off, install the MicroSD card into your Raspberry Pi
 * Connect the Raspberry Pi to a monitor and keyboard/mouse
 * Power up the Raspberry Pi
