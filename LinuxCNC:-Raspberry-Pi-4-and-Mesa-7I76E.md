@@ -7,7 +7,7 @@ Optional instructions are included to enable VNC/SSH to allow remote terminal an
 First, you'll want to get the latest version of LinuxCNC for the Raspberry Pi. LinuxCNC itself is software that runs on Linux, but it is distributed as a full operating system image that is set up and ready to run. As of the time of this article, LinuxCNC 2.8.0 is the latest version. On the [LinuxCNC downloads page](http://linuxcnc.org/downloads/) there is an entry titled **LinuxCNC 2.8.0 Raspberry Pi OS based on Debian 10 Buster** that you need to download. The file size is about 1.2GB.
 
 ### Flashing your Raspberry Pi MicroSD Card
-To "install" an operating system on your Raspberry Pi, you must flash the OS image onto the MicroSD card. There are various software packages available to flash images and [balenaEtcher](https://www.balena.io/etcher/) is among the easiest.
+To "install" an operating system on your Raspberry Pi, you must flash the OS image onto the "hard drive" that the Pi will use. For the purpose of this article, it is assumed that you will be using a standard MicroSD card. Alternative options exist such as connecting an external SSD via USB. There are various software packages available to flash images and [balenaEtcher](https://www.balena.io/etcher/) is among the easiest.
 * Download/install balenaEtcher
 * Using a MicroSD/SD card adapter, connect your MicroSD card to your computer
 * Launch balenaEtcher
