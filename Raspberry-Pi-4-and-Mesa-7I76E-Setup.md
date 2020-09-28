@@ -17,6 +17,9 @@ To "install" an operating system on your Raspberry Pi, you must flash the OS ima
 
 ## Setting up the Raspberry Pi
 ### First Launch
-After you've flashed your SD card with the LinuxCNC-provided operating system, install the SD card into your Raspberry Pi. Connect the Raspberry Pi to a monitor and keyboard/mouse. Boot up the Raspberry Pi.
+After you've flashed your SD card with the LinuxCNC-provided operating system:
+* While powered off, install the SD card into your Raspberry Pi
+* Connect the Raspberry Pi to a monitor and keyboard/mouse
+* Plug it in to boot up the Raspberry Pi
 
 There will be a series of dialog boxes that will take you through the initial setup of the device. Optionally, connect to your WiFi when prompted.
