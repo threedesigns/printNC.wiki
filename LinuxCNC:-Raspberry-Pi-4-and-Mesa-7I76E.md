@@ -18,7 +18,7 @@ The configuration of the Mesa 7I76E board to communicate with your Raspberry Pi 
 
 ## Setting up the Raspberry Pi
 ### First Launch
-After you've flashed your SD card with the LinuxCNC-provided operating system:
+Using your SD card flashed with the LinuxCNC-provided operating system:
 * While powered off, install the SD card into your Raspberry Pi
 * Connect the Raspberry Pi to a monitor and keyboard/mouse
 * Power up the Raspberry Pi
