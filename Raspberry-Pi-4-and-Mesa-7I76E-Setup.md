@@ -33,11 +33,13 @@ Next, you will set up a static IP address on your Raspberry Pi eth0 interface. O
 
 Navigate to the bottom of the file using your arrow key and enter the following:
 
-```interface eth0
-static ip_address=10.10.10.1/24```
+```
+interface eth0
+static ip_address=10.10.10.1/24
+```
 
 Then, save the file using `CTRL+X`, `Y`, and then `Enter`.
 Finally, for these settings to take effect you will reboot your Pi using
 
-`sudo reboot`
+```sudo reboot```
 
