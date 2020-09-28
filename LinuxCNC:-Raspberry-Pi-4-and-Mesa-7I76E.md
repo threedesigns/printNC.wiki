@@ -34,7 +34,7 @@ There will be a series of dialog boxes that will take you through the initial se
 ### Configuring your Ethernet port
 Next, you will need to set up a static IP address on your Raspberry Pi eth0 interface that is on the same subnet as the Mesa board. Open a terminal and enter the following command to open the dhcpd configuration file:
 ```
-sudo nano /etc/network/dhcpd.conf
+sudo nano /etc/dhcpcd.conf
 ```
 Navigate to the bottom of the file using your arrow key and enter the following:
 ```
