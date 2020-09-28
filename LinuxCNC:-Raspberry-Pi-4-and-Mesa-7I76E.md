@@ -31,6 +31,8 @@ Using your drive flashed with the LinuxCNC-provided operating system:
 
 There will be a series of dialog boxes that will take you through the initial setup of the device. Optionally, connect to your WiFi when prompted. **When asked to ***Update Software***, choose carefully!** It is a best practice to devote this device solely to running LinuxCNC. The out-of-the-box operating system is expected to work with LinuxCNC. If you perform system updates you could inadvertently make a system change that affects the performance or compatibility of LinuxCNC. I recommend to Skip updates.
 
+Once complete, you will be prompted to restart your Pi. You can do so now, or you can wait until you've finished the Ethernet configuration.
+
 ### Configuring your Ethernet port
 Next, you will need to set up a static IP address on your Raspberry Pi eth0 interface that is on the same subnet as the Mesa board. Open a terminal and enter the following command:
 ```
