@@ -24,6 +24,8 @@ With W1 set in the LEFT position, connect your power supply as shown below [(sou
 
 ![Mesa 7I76E Power Supply Config](https://raw.githubusercontent.com/threedesigns/printNC/master/images/Mesa7I76EPower.PNG)
 
+Note that the diagram shows a 24V power supply, although this is not explicitly necessary. Consult the Mesa 7I76E manual for power supply requirements.
+
 ## Setting up the Raspberry Pi
 ### First Launch
 Using your drive flashed with the LinuxCNC-provided operating system:
