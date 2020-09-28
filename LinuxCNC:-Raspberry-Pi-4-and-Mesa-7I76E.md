@@ -14,7 +14,7 @@ To "install" an operating system on your Raspberry Pi, you must flash the OS ima
 * Flash!
 
 ## Setting up the Mesa 7I76E Board
-The configuration of the Mesa 7I76E board to communicate with your Raspberry Pi is very simple. Pin W3 on the board configures the IP address of the device. In our case, we want the W3 pin in the "up" position ("up" is a relative term -- it is assumed that your Ethernet is pointing left). This will configure the device to use a static IP address of 10.10.10.10
+The configuration of the Mesa 7I76E board to communicate with your Raspberry Pi is very simple. Pin W3 on the board configures the IP address of the device. In our case, we want the W3 pin in the "up" position ("up" is a relative term -- it is assumed that your Ethernet port is pointing left). This will configure the device to use a static IP address of 10.10.10.10
 
 ## Setting up the Raspberry Pi
 ### First Launch
