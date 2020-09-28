@@ -29,12 +29,12 @@ There will be a series of dialog boxes that will take you through the initial se
 ### Configuring your Ethernet port
 Next, you will set up a static IP address on your Raspberry Pi eth0 interface. Open a terminal and enter the following command:
 
-`sudo nano /etc/network/dhcpd.conf`
+```sudo nano /etc/network/dhcpd.conf```
 
 Navigate to the bottom of the file using your arrow key and enter the following:
 
-``interface eth0
-static ip_address=10.10.10.1/24``
+```interface eth0
+static ip_address=10.10.10.1/24```
 
 Then, save the file using `CTRL+X`, `Y`, and then `Enter`.
 Finally, for these settings to take effect you will reboot your Pi using
