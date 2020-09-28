@@ -1,7 +1,5 @@
 # LinuxCNC: Raspberry Pi 4 and Mesa 7I76E
-## Preface
 LinuxCNC is control software that will allow you to control your CNC machine with either a parallel port or an ethernet connection. The purpose of this article is to help you completely configure your Raspberry Pi 4 to run LinuxCNC and to communicate with a Mesa 7I76E card via ethernet. Optional instructions are included to enable SSH/VNC to allow remote terminal and desktop access.
-
 
 ## Preliminary Work
 ### Downloading LinuxCNC
@@ -16,6 +14,9 @@ To "install" an operating system on your Raspberry Pi, you must flash the OS ima
 * Ensure that the SD card is selected in the middle of the application (IMPORTANT!! don't accidentally flash the wrong drive)
 * Flash!
 
+## Setting up the Mesa 7I76E Board
+The configuration of the Mesa 7I76E board to communicate with your Raspberry Pi is very simple. Pin W3 on the board configures the IP address of the device. In our case, we want the W3 pin in the "up" position ("up" is a relative term -- it is assumed that your Ethernet is pointing left). This will configure the device to use a static IP address of 10.10.10.10
+
 ## Setting up the Raspberry Pi
 ### First Launch
 After you've flashed your SD card with the LinuxCNC-provided operating system:
@@ -24,3 +25,14 @@ After you've flashed your SD card with the LinuxCNC-provided operating system:
 * Power up the Raspberry Pi
 
 There will be a series of dialog boxes that will take you through the initial setup of the device. Optionally, connect to your WiFi when prompted.
+
+### Configuring your Ethernet port
+Next, you will set up a static IP address on your Raspberry Pi eth0 interface. Open a terminal and enter the following command:
+`sudo nano /etc/network/dhcpd.conf`
+Navigate to the bottom of the file using your arrow key and enter the following:
+`interface eth0
+static ip_address=10.10.10.1/24`
+Then, save the file using `CTRL+X`, `Y`, and then `Enter`.
+Finally, for these settings to take effect you will reboot your Pi using
+`sudo reboot`
+
