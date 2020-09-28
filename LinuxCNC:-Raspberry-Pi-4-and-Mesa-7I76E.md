@@ -55,7 +55,13 @@ ping 10.10.10.10
 ```
 If successful, you should get ping responses as shown below:
 ```
-example ping response
+pi@linuxcnc:~ $ ping 10.10.10.10
+PING 10.10.10.10 (10.10.10.10) 56(84) bytes of data.
+64 bytes from 10.10.10.10: icmp_seq=1 ttl=64 time=0.103 ms
+64 bytes from 10.10.10.10: icmp_seq=2 ttl=64 time=0.103 ms
+64 bytes from 10.10.10.10: icmp_seq=3 ttl=64 time=0.102 ms
+64 bytes from 10.10.10.10: icmp_seq=4 ttl=64 time=0.094 ms
+64 bytes from 10.10.10.10: icmp_seq=5 ttl=64 time=0.090 ms
 ```
 To cancel the pinging operation and regain control of your terminal, press `CTRL+C`. If you did not get any successful ping responses, you *might* have a problem with your configuration. Before trying further troubleshooting, simply power down (unplug) the Mesa board and the Raspberry Pi and then power them back on. After rebooting, try pinging the Mesa board again to see if it works. If not, consult the [#LinuxCNC](https://discord.gg/WD84VZv) channel on the Discord server for further assistance.
 
