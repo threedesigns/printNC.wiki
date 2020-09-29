@@ -69,6 +69,10 @@ PING 10.10.10.10 (10.10.10.10) 56(84) bytes of data.
 ```
 To cancel the pinging operation and regain control of your terminal, press `CTRL+C`. If you did not get any successful ping responses, you *might* have a problem with your configuration. Before trying further troubleshooting, simply power down (unplug) the Mesa board and the Raspberry Pi and then power them back on. After rebooting, try pinging the Mesa board again to see if it works. If not, consult the [#LinuxCNC](https://discord.gg/WD84VZv) channel on the Discord server for further assistance.
 
+**That's it! You're all set up. Finally, you'll want to go to `Menu -> CNC -> Pncconf Wizard` to set up your machine.**
+
+***
+
 ### (Optional) Enabling VNC and SSH
 A Raspberry Pi can be used by connecting a monitor and keyboard/mouse as you've likely done up until this point; however, sometimes it is more convenient to connect to the Pi remotely from another computer such as a laptop or desktop on the same network. VNC is a tool that will allow you do control your Pi similar to Windows' Remote Desktop functionality. SSH will allow you to connect to the terminal of the Pi.
 
@@ -83,4 +87,9 @@ If you choose to control your Pi via VNC without a monitor attached, there is on
 * Select Finish
 * Select Yes
 
-That's it! You're all set up. Finally, you'll want to go to `Menu -> CNC -> Pncconf Wizard` to set up your machine.
+### (Optional) Giving your Raspberry Pi a Static IP on WiFi
+If you want to regularly connect to your Raspberry Pi (file transfer, VNC access, SSH, etc.) then you should take the time to assign your Pi a static IP address on your router. Doing so varies wildly by manufacturer, but a high-level overview of the process is as follows:
+* Access your router login page
+* Navigate to WLAN setup or address reservation and identify which connected device is your Pi
+* Assign the Pi an address (192.168.1.83 for example)
+* Save the changes and reboot your Pi
