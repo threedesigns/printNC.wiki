@@ -51,7 +51,7 @@ Finally, for these settings to take effect you will reboot your Pi using
 sudo reboot
 ```
 ### Verifying Communication
-Once your Pi is online and has been configured with a static IP address on the eth0 interface, connect it to your Mesa board and ensure the Mesa board is connected to power. Open a terminal and test the connection to the Mesa board using `ping` as follows:
+Once your Pi is online and has been configured with a static IP address on the eth0 interface, connect it to your Mesa board via Ethernet and ensure the Mesa board is connected to power. Open a terminal and test the connection to the Mesa board using `ping` as follows:
 ```
 ping 10.10.10.10
 ```
