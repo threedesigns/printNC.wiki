@@ -78,7 +78,14 @@ To enable these options, go to `Menu (top left - the Raspberry icon) -> Preferen
 * [VNC: Remote access a Raspberry Pi](https://magpi.raspberrypi.org/articles/vnc-raspberry-pi)
 * [SSH: Remote control your Raspberry Pi](https://magpi.raspberrypi.org/articles/ssh-remote-control-raspberry-pi)
 
-If you choose to control your Pi via VNC without a monitor attached, there is one more thing you must do. If you reboot your Pi with no monitor plugged in, you will get a message on VNC that states "Cannot currently show the desktop." This is because the Pi does not know what resolution to display. To fix this, you need to do a few things in the terminal. If you have SSH enabled, you can still SSH into the Pi and you can change the settings from there. * Open a terminal and type `sudo raspi-config`
+If you choose to control your Pi via VNC without a monitor attached, there is one more thing you must do. If you reboot your Pi with no monitor plugged in, you will get a message on VNC that states "Cannot currently show the desktop." This is because the Pi does not know what resolution to display. To fix this, you need to do a few things in the terminal. If you have SSH enabled, you can still SSH into the Pi and you can change the settings from there. * Open a terminal and type `sudo nano /boot/config.ext`
+* Add the following code:
+```
+#framebuffer_width=1920
+#framebuffer_height=1080
+```
+* Type `CTRL+X`, `Y`, `Enter` to save the file
+* Type `sudo raspi-config`
 * Navigate to `Advanced Options` and `Resolution`
 * Choose a resolution besides Default
 * Select Ok 
