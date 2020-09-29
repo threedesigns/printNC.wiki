@@ -89,9 +89,9 @@ If you choose to control your Pi via VNC without a monitor attached, there is on
 * Type `sudo raspi-config`
 * Navigate to `Advanced Options` and `Resolution`
 * Choose a resolution besides Default
-* Select Ok 
-* Select Finish
-* Select Yes
+* Select `Ok`
+* Select `Finish`
+* Select `Yes` to reboot
 
 ### (Optional) Giving your Raspberry Pi a Static IP on WiFi
 If you want to regularly connect to your Raspberry Pi (file transfer, VNC access, SSH, etc.) then you should take the time to assign your Pi a static IP address on your router. Doing so varies wildly by manufacturer, but a high-level overview of the process is as follows:
