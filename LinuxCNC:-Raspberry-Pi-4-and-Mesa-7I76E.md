@@ -91,3 +91,4 @@ If you want to regularly connect to your Raspberry Pi (file transfer, VNC access
 * Navigate to WLAN setup or address reservation and identify which connected device is your Pi
 * Assign the Pi an address (192.168.1.83 for example)
 * Save the changes and reboot your Pi
+* Verify that your Pi has taken the new address by running `sudo ifconfig` in the terminal and looking at the IP address by wlan0
