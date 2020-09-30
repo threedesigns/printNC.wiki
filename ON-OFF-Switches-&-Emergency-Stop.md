@@ -4,9 +4,7 @@ The On/Off switch. It sounds very simple, it is just a switch. But is it really?
 
 **In IEC 60204-1 ("Safety of machinery") we can read:**
 
-*Upon restoration of the voltage or upon switching on the incoming supply, automatic or
-unexpected restarting of the machine shall be prevented where such a restart can cause a
-hazardous situation. 
+* Upon restoration of the voltage or upon switching on the incoming supply, automatic or unexpected restarting of the machine shall be prevented where such a restart can cause a hazardous situation. 
 
 ## Emergency Stop
 
