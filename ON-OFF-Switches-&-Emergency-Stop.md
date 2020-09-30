@@ -1,10 +1,12 @@
 ## ON/OFF Circuit.
 
-The On/Off switch. It sounds very simple, it is just a switch. But is it really? From a safety perspective, a mechanical switch is usually not the best alternative on any machine that can move by itself. This is because it does not fulfill one of the basic safety conditions, that a machine never should be able to start unexpectedly after a power loss
+The On/Off switch. It sounds very simple, it is just a switch. But is it really? From a safety perspective, a mechanical switch is usually not the best alternative on any machine that can move by itself. This is because it does not fulfill one of the basic safety conditions, that a machine never should be able to start unexpectedly and cause a dangerous situation after a cable is plugged in, a power loss is restored etc.
 
-**In IEC 60204-1 ("Safety of machinery") we can read:**
+**In the standards document IEC 60204-1 ("Safety of machinery") we can read:**
 
 * Upon restoration of the voltage or upon switching on the incoming supply, automatic or unexpected restarting of the machine shall be prevented where such a restart can cause a hazardous situation. 
+
+The easiest way to implement a safe On/Off switch in our relatively simple machines is to make use of a self holding relay circuit, where you use momentary push buttons to turn the machine on and off and the relay is what saves the state.
 
 ## Emergency Stop
 
