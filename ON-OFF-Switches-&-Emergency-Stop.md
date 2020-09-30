@@ -7,7 +7,8 @@ The On/Off switch. It sounds very simple, it is just a switch. But is it really?
 * Upon restoration of the voltage or upon switching on the incoming supply, automatic or unexpected restarting of the machine shall be prevented where such a restart can cause a hazardous situation. 
 
 **Self holding relay circuit**
-The easiest way to implement a safe On/Off switch in our relatively simple machines is to make use of a self holding relay circuit, where you use momentary push buttons to turn the machine on and off and the relay is what saves the state.
+
+The easiest way to implement a safe On/Off switch in our relatively simple machines is to make use of a self holding relay circuit, where you use momentary push buttons to turn the machine on and off and the relay is what saves the state. This kind of circuit is only stable with power on, so if you get a power loss of any kind, the machine will revert back to its "off" state.
 
 ## Emergency Stop
 
