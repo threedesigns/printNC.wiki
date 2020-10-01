@@ -17,6 +17,7 @@ Reference for shield requirement:
 https://www.wireandcabletips.com/how-much-importance-does-shielding-have-on-my-vfd-cable-selection/
 
 ## Recommended wiring for steppers:
+Shield connected to ground at electronics enclosure only.
 
 Foil shielded 4 conductor wire. 
 Up to 5A steppers can use #22 AWG or 0.75mm^2 cable.
