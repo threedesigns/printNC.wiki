@@ -29,6 +29,7 @@ Cat5/6 ethernet cable (stranded or patch, not solid core or riser) or 2-3 conduc
 ## Recommended lengths for cable
 
 For a standard sized PNC with the controller mounted within 1m of the end of the Y cablechain: 
-5m (16.5ft) VFD cable
-15m (50ft) Stepper cable
-15m (50ft) endstop cable
+
+* 5m (16.5ft) VFD cable
+* 15m (50ft) Stepper cable
+* 15m (50ft) endstop cable
