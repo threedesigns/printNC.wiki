@@ -26,7 +26,9 @@ Up to 5A steppers can use #22 AWG or 0.75mm^2 cable.
 
 Cat5/6 ethernet cable (stranded or patch, not solid core or riser) or 2-3 conductor shielded #24AWG (or larger) 
 
-## Recommended lengths for cable, for a standard sized PNC with the controller mounted within 1m of the end of the Y cablechain: 
+## Recommended lengths for cable
+
+For a standard sized PNC with the controller mounted within 1m of the end of the Y cablechain: 
 5m (16.5ft) VFD cable
 15m (50ft) Stepper cable
 15m (50ft) endstop cable
