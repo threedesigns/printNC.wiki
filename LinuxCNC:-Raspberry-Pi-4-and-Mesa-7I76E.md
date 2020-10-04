@@ -20,7 +20,7 @@ The configuration of the Mesa 7I76E board to communicate with your Raspberry Pi 
 
 After configuring pin W2 and W3, you'll need to supply power to your Mesa board. There are two different schemes for powering your Mesa board and both methods are described in the [Mesa 7I76E manual](http://www.mesanet.com/pdf/parallel/7i76eman.pdf). For a PrintNC, it is sufficient to share Field I/O power with Logic Power (pin W1 in the LEFT position). After verifying the position of W1, connect your power supply as shown below [(source)](https://www.forum.linuxcnc.org/27-driver-boards/31912-my-7i76e-connection-sheet).
 
-![Mesa 7I76E Power Supply Config](https://raw.githubusercontent.com/threedesigns/printNC/master/images/Mesa7I76EPower.PNG)
+![Mesa 7I76E Power Supply Config](Media/Images/Mesa7I76EPower.PNG)
 
 Note that the diagram shows a 24V power supply; however, this is not explicitly necessary. Consult the Mesa 7I76E manual for power supply requirements.
 
