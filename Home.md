@@ -11,7 +11,7 @@ Some additional information can also be found on the official website: [https://
 
 1. Join the [Discord server](https://discord.com/invite/RxzPna6), where the community is most active. It's currently the best resource to help answer your questions and guide you in the right direction, and the ideal place to contribute your own knowledge and skills.
 2. Read the [FAQ](https://github.com/threedesigns/printNC/wiki/FAQ) and browse this wiki. Please note that like everything else in this project, it's a work-in-progress.
-3. Check out the [Notion gallery](https://www.notion.so/Gallery-ec2d65f67879401fac79c2fd285c456a) for images of current builds and useful information drawn from community discussion.
+3. Check out the [Notion gallery](https://www.notion.so/Gallery-ec2d65f67879401fac79c2fd285c456a) which highlights current build logs in addition to completed machines.
 3. Determine the work area that is required. The standard-build printNC has a cutting area of 1000 mm x 600 mm, but you can customize your build to your needs using the PrintNC Calculator: ([Metric](https://threedesign.store/metric-frame-size-calculator/) / [Imperial](https://threedesign.store/imperial-frame-size-calculator/))
 4. Download and inspect the latest [Fusion 360 assembly file](https://a360.co/3cYI9mZ). You can use this to input your build parameters and generate the necessary files for the 3D-printed components (including NEMA 17 or 23 motor mounts).
 5. Collect the remaining materials. [See the BOM](https://docs.google.com/spreadsheets/d/1c6d8WWfv6WPYxFMVBvd9WljQqx8IYBTDOvztuTnODhs/edit#gid=1239777862) for a list of necessary parts.
