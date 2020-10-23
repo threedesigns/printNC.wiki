@@ -1,4 +1,4 @@
-# PrintNC V1.0
+# PrintNC V2.1
 ![printNC Logo](https://i.ibb.co/b2mm6SV/Nema17-Print-NCRender.png)
 
 The PrintNC is a high performance, DIY CNC router. It's based on a steel frame to ensure rigidity and uses 3D printed parts to make assembly easy.
